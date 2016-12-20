@@ -4,6 +4,9 @@ Welcome to the HTML_CSS_ROR wiki!
 
 * What is it look like ? 
 * HTML , CSS , JavaScript
+ * HTML -> Webpage Structure
+ * CSS -> Webpage Style
+
 
 # Back End (One for website)
 
