@@ -2,24 +2,24 @@ Welcome to the HTML_CSS_ROR wiki!
 
 # HTML and CSS Fundamentals
 
-## Introduction
-## Introduction to HTML
-## Use CSS to Add Some Style
-## Add an Image
-## Link to a Stylesheet
+## [1] Introduction
+## [2] Introduction to HTML
+## [3] Use CSS to Add Some Style
+## [4] Add an Image
+## [5] Link to a Stylesheet
 
 # Make Your First Homepage
 
-## HTML Tags
-## Link to Your Social Media
-## Use CSS to Customize the Homepage
-## Add a Background Image
-## Transparency, Fonts , and Rounded Borders
-## Embed a Youtube Video
-## How to Center HTML Elements & Add a Facebook Like Button
-## Use Divs to Layout Your Page
-## Use CSS to Visualize the Layout
-## Float the Sidebar
-## HTML IDs and Classes Explained
+## [6] HTML Tags
+## [7] Link to Your Social Media
+## [8] Use CSS to Customize the Homepage
+## [9] Add a Background Image
+## [10] Transparency, Fonts , and Rounded Borders
+## [11] Embed a Youtube Video
+## [12] How to Center HTML Elements & Add a Facebook Like Button
+## [13] Use Divs to Layout Your Page
+## [14] Use CSS to Visualize the Layout
+## [15] Float the Sidebar
+## [16] HTML IDs and Classes Explained
 
 
