@@ -1,5 +1,9 @@
 Welcome to the HTML_CSS_ROR wiki!
 
+# IDE
+
+* sublime
+
 # Front End 
 
 * What is it look like ? 
@@ -12,3 +16,14 @@ Welcome to the HTML_CSS_ROR wiki!
 
 * Process Thing , DataBase connection ...
 * ROR , Python , PHP
+
+# Resources 
+
+* Stack OverFlow
+* Mozilla Developer Network
+* W3schools.com
+
+# Embedded
+
+* facebook for developers
+* youtube embedded
